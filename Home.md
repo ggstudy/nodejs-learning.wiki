@@ -13,3 +13,7 @@ node debug app.js
 4. JS 的问题，大量的一致性不能在编译时检查，都要到运行时。很容易出错。
 
 5. nodejs 的升级 ==》 http://www.jb51.net/article/52409.htm
+
+6. PhantomJS 是一个基于WebKit的服务器端 JavaScript API。可以当作无界面的浏览器。http://www.woiweb.net/phantomjs-quick-use-tutorials.html
+
+7. casperjs CasperJS[1] 是一个开源的导航脚本处理和测试工具，基于PhantomJS（前端自动化测试工具）编写。CasperJS简化了完整的导航场景的过程定义，提供了用于完成常见任务的实用的高级函数、方法和语法。
