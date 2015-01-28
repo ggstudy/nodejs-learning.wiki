@@ -11,3 +11,5 @@ Welcome to the nodejs-learning wiki!
 node debug app.js
 
 4. JS 的问题，大量的一致性不能在编译时检查，都要到运行时。很容易出错。
+
+5. nodejs 的升级 ==》 http://www.jb51.net/article/52409.htm
